@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/yub/static/css/main.18e11287.css",
+    "main.js": "/yub/static/js/main.f2a2b66a.js",
+    "static/js/879.4592ce19.chunk.js": "/yub/static/js/879.4592ce19.chunk.js",
+    "static/js/453.42145387.chunk.js": "/yub/static/js/453.42145387.chunk.js",
+    "service-worker.js": "/yub/service-worker.js",
+    "index.html": "/yub/index.html",
+    "main.18e11287.css.map": "/yub/static/css/main.18e11287.css.map",
+    "main.f2a2b66a.js.map": "/yub/static/js/main.f2a2b66a.js.map",
+    "879.4592ce19.chunk.js.map": "/yub/static/js/879.4592ce19.chunk.js.map",
+    "453.42145387.chunk.js.map": "/yub/static/js/453.42145387.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.18e11287.css",
+    "static/js/main.f2a2b66a.js"
+  ]
+}
