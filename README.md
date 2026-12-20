@@ -5,6 +5,7 @@
 2025년 2학기 **스마트교통물류** 수업 프로젝트
 
 🔗 **OR-Tools 매칭 예제 시각화 데모:** https://yubee925.github.io/seongnam-taxi-dispatch-simulation
+📄 **수업 제출 기말보고서 (16쪽):** [report/final-report.pdf](report/final-report.pdf)
 
 ## 결과 요약
 
@@ -53,6 +54,17 @@
 
 ![naive](image/naive_vs_simulation.png)
 
+## 기말보고서 이후 보완한 점
+
+기말보고서는 1분 단위 배차와 택시 100·200·300대 대기시간 비교, 비용 최소 대수 탐색까지 다뤘어요. 이 저장소에서는 그 분석을 이렇게 보완했어요.
+
+| 기말보고서 | 이 저장소 |
+|---|---|
+| 승객마다 가장 가까운 택시까지의 직선거리로 대기시간 계산 | 택시가 운행 중에는 호출을 못 받는 효과까지 반영한 시뮬레이션 |
+| 위경도 차이에 111km를 곱한 근사 거리, 15km/h | OSM 도로망 거리, 25km/h |
+| 택시 대수별 1회 계산 | 대수마다 초기 위치를 바꿔 5번 반복해 평균 |
+| 비용 최소 대수의 개념 제시 | 적정 대수 약 350대를 수치로 도출 |
+
 ## 한계와 개선 방향
 
 - 평균 주행속도를 25km/h로 고정 → 시간대·도로별 속도 반영
@@ -70,6 +82,7 @@ jupyter notebook taxi_dispatch_simulation.ipynb
 
 ```
 taxi_dispatch_simulation.ipynb   배차 시뮬레이션·적정 대수 분석 (메인)
+report/final-report.pdf          수업 제출 기말보고서
 passenger_data.csv               성남시 택시 호출 데이터 (하루 24,427건)
 data/
 ├── seongnam_boundary.geojson    성남시 행정경계 (OSM)
