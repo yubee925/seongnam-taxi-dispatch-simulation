@@ -71,6 +71,15 @@
 - 빈 택시는 하차 지점에서 대기 → 수요가 많은 곳으로 빈 차를 재배치하는 전략 비교
 - 승객을 한 명씩 차례로 배차 → OR-Tools 일괄 매칭(`dispatch_ortools_matching.ipynb`)과 비교
 
+## 참고 자료
+
+직접 만들지 않은 내용은 아래 자료에서 발췌·참고했어요. 원문 파일은 저작권 때문에 저장소에 올리지 않고 목록만 남겼어요.
+
+- 수업 제공 기말 과제 노트북 `final_project_student_copy.ipynb`와 성남시 택시 호출 데이터(`passenger_data.csv`)
+- 수업 제공 강의 자료 「Simulating Mobility Systems」
+- 수업 제공 참고 코드: OR-Tools 승객-차량 매칭 예제, `etc/` 시뮬레이터·OSRM 모듈, `simulation_vis/` 배차 애니메이션 뷰어
+- © OpenStreetMap contributors (ODbL) — 성남시 행정경계·도로망
+
 ## 실행 방법
 
 ```bash
